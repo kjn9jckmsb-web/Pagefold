@@ -1,0 +1,17 @@
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["dist", "build", "tmp"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP", "SIM", "RUF100"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unreachable = true
+files = ["pagefold", "tests", "build.py", "main.py"]
+
+[[tool.mypy.overrides]]
+module = ["pypdfium2", "pypdfium2.*", "openpyxl", "openpyxl.*", "defusedxml.*", "tesserocr", "tesserocr.*", "xlsxwriter"]
+ignore_missing_imports = true

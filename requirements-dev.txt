@@ -1,0 +1,15 @@
+-r requirements.txt
+altgraph==0.17.5
+ast_serialize==0.13.1
+librt==0.17.0
+mypy==2.5.0
+mypy_extensions==1.2.0
+packaging==26.4
+pathspec==1.1.1
+pefile==2024.8.26
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.11
+pywin32-ctypes==0.2.3
+ruff==0.17.7
+setuptools==84.2.1
+types-reportlab==5.1.0.20261217
