@@ -6,7 +6,11 @@
 
 Windows x64 的本地 PDF 工具。无需账号、网络服务、Adobe 软件或 Office。处理内容不上传。桌面版只保留当前窗口内的队列，关闭即清空。
 
-从 GitHub 下载的源码请按[从源码启动](#从源码启动)操作。需要生成 Windows 便携版时，请参阅[测试与构建](#测试与构建)。
+## 下载 Windows 便携版
+
+**[下载 Windows x64 便携版（ZIP，约 86 MiB）](https://github.com/kjn9jckmsb-web/Pagefold/releases/download/v2.0.0-preview.C6/PageFold-2.0.0-preview.C6-win64.zip)** · [版本说明](https://github.com/kjn9jckmsb-web/Pagefold/releases/tag/v2.0.0-preview.C6) · [SHA-256 校验文件](https://github.com/kjn9jckmsb-web/Pagefold/releases/download/v2.0.0-preview.C6/PageFold-2.0.0-preview.C6-SHA256.txt)
+
+便携版已包含运行环境及中英文 OCR 语言包，解压后即可启动。GitHub 的 **Code → Download ZIP** 下载的是源码。需要自行编译时，请参阅[从源码启动](#从源码启动)和[测试与构建](#测试与构建)。
 
 ## 使用便携版
 
